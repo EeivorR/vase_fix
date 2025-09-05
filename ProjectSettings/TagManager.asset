@@ -1,0 +1,248 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - vase
+  - vasePart_0
+  - vasePart_1
+  - vasePart_2
+  - vasePart_3
+  - vasePart_4
+  - vasePart_5
+  - vasePart_6
+  - vasePart_7
+  - vasePart_8
+  - vasePart_9
+  - vasePart_10
+  - vasePart_11
+  - vasePart_12
+  - vasePart_13
+  - vasePart_14
+  - vasePart_15
+  - vasePart_16
+  - vasePart_17
+  - vasePart_18
+  - vasePart_19
+  - vasePart_20
+  - vasePart_21
+  - vasePart_22
+  - vasePart_23
+  - vasePart_24
+  - vasePart_25
+  - vasePart_26
+  - vasePart_27
+  - vasePart_28
+  - vasePart_29
+  - vasePart_30
+  - vasePart_31
+  - vasePart_32
+  - vasePart_33
+  - vasePart_34
+  - vasePart_35
+  - vasePart_36
+  - vasePart_37
+  - vasePart_38
+  - vasePart_39
+  - vasePart_40
+  - vasePart_41
+  - vasePart_42
+  - vasePart_43
+  - vasePart_44
+  - vasePart_45
+  - vasePart_46
+  - vasePart_47
+  - vasePart_48
+  - vasePart_49
+  - vasePart_50
+  - vasePart_51
+  - vasePart_52
+  - vasePart_53
+  - vasePart_54
+  - vasePart_55
+  - vasePart_56
+  - vasePart_57
+  - vasePart_58
+  - vasePart_59
+  - vasePart_60
+  - vasePart_61
+  - vasePart_62
+  - vasePart_63
+  - vasePart_64
+  - vasePart_65
+  - vasePart_66
+  - vasePart_67
+  - vasePart_68
+  - vasePart_69
+  - vasePart_70
+  - vasePart_71
+  - vasePart_72
+  - vasePart_73
+  - vasePart_74
+  - vasePart_75
+  - vasePart_76
+  - vasePart_77
+  - vasePart_78
+  - vasePart_79
+  - vasePart_80
+  - vasePart_81
+  - vasePart_82
+  - vasePart_83
+  - vasePart_84
+  - vasePart_85
+  - vasePart_86
+  - vasePart_87
+  - vasePart_88
+  - vasePart_89
+  - vasePart_90
+  - vasePart_91
+  - vasePart_92
+  - vasePart_93
+  - vasePart_94
+  - vasePart_95
+  - vasePart_96
+  - vasePart_97
+  - vasePart_98
+  - vasePart_99
+  - vasePart_100
+  - vasePart_101
+  - vasePart_102
+  - vasePart_103
+  - vasePart_104
+  - vasePart_105
+  - vasePart_106
+  - vasePart_107
+  - vasePart_108
+  - vasePart_109
+  - vasePart_110
+  - vasePart_111
+  - vasePart_112
+  - vasePart_113
+  - vasePart_114
+  - vasePart_115
+  - vasePart_116
+  - vasePart_117
+  - vasePart_118
+  - vasePart_119
+  - vasePart_120
+  - vasePart_121
+  - vasePart_122
+  - vasePart_123
+  - vasePart_124
+  - vasePart_125
+  - vasePart_126
+  - vasePart_127
+  - vasePart_128
+  - vasePart_129
+  - vasePart_130
+  - vasePart_131
+  - vasePart_132
+  - vasePart_133
+  - vasePart_134
+  - vasePart_135
+  - vasePart_136
+  - vasePart_137
+  - vasePart_138
+  - vasePart_139
+  - vasePart_140
+  - vasePart_141
+  - vasePart_142
+  - vasePart_143
+  - vasePart_144
+  - vasePart_145
+  - vasePart_146
+  - vasePart_147
+  - vasePart_148
+  - vasePart_149
+  - vasePart_150
+  - vasePart_151
+  - vasePart_152
+  - vasePart_153
+  - vasePart_154
+  - vasePart_155
+  - vasePart_156
+  - vasePart_157
+  - vasePart_158
+  - vasePart_159
+  - vasePart_160
+  - vasePart_161
+  - vasePart_162
+  - vasePart_163
+  - vasePart_164
+  - vasePart_165
+  - vasePart_166
+  - vasePart_167
+  - vasePart_168
+  - vasePart_169
+  - vasePart_170
+  - vasePart_171
+  - vasePart_172
+  - vasePart_173
+  - vasePart_174
+  - vasePart_175
+  - vasePart_176
+  - vasePart_177
+  - vasePart_178
+  - vasePart_179
+  - vasePart_180
+  - vasePart_181
+  - vasePart_182
+  - vasePart_183
+  - vasePart_184
+  - vasePart_185
+  - vasePart_186
+  - vasePart_187
+  - vasePart_188
+  - vasePart_189
+  - vasePart_190
+  - vasePart_191
+  - vasePart_192
+  - vasePart_193
+  - vasePart_194
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - ground
+  - vasePart
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Light Layer 1
+  - Light Layer 2
+  - Light Layer 3
+  - Light Layer 4
+  - Light Layer 5
+  - Light Layer 6
+  - Light Layer 7
