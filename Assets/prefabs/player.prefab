@@ -166,7 +166,12 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   rayLength: 100
-  grapOffset: 2
+  minDistance: 1
+  maxDistance: 10
+  scrollSpeed: 3
+  vasePartMinDistance: 0
+  vasePartMaxDistance: 5
+  vasePartEscapeSpeed: 0.001
 --- !u!1 &8502133192923339697
 GameObject:
   m_ObjectHideFlags: 0
@@ -179,6 +184,7 @@ GameObject:
   - component: {fileID: 3310229527754868587}
   - component: {fileID: 8647638861170798962}
   - component: {fileID: 1066386158520611810}
+  - component: {fileID: 6832531346045201525}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -304,3 +310,31 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+--- !u!114 &6832531346045201525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8502133192923339697}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fea62645d1bfa94694efceeabe3421f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  captureCamera: {fileID: 3310229527754868587}
+  outputWidth: 1280
+  outputHeight: 720
+  captureEveryFrame: 0
+  captureKey: 99
+  captureCooldown: 0.15
+  targetLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  targetTags: []
+  meshVertexStride: 4
+  includeChildrenMeshes: 1
+  expandMode: 1
+  expandAmount: 4
+  keepInside01: 1
+  minBoxPixels: 2

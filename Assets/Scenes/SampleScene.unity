@@ -119,44 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &330585543 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8502133192923339697, guid: 0999d9246b0db2c44a5495092265315e, type: 3}
-  m_PrefabInstance: {fileID: 7135055958804468106}
-  m_PrefabAsset: {fileID: 0}
---- !u!20 &330585545 stripped
-Camera:
-  m_CorrespondingSourceObject: {fileID: 3310229527754868587, guid: 0999d9246b0db2c44a5495092265315e, type: 3}
-  m_PrefabInstance: {fileID: 7135055958804468106}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &330585548
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 330585543}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2fea62645d1bfa94694efceeabe3421f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  captureCamera: {fileID: 330585545}
-  outputWidth: 1280
-  outputHeight: 720
-  captureEveryFrame: 0
-  captureKey: 99
-  captureCooldown: 0.15
-  targetLayers:
-    serializedVersion: 2
-    m_Bits: 128
-  targetTags: []
-  meshVertexStride: 4
-  includeChildrenMeshes: 1
-  expandMode: 1
-  expandAmount: 4
-  keepInside01: 1
-  minBoxPixels: 2
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -14043,20 +14005,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6185332152063747264, guid: 0999d9246b0db2c44a5495092265315e, type: 3}
-      propertyPath: grapOffset
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6185332152063747264, guid: 0999d9246b0db2c44a5495092265315e, type: 3}
-      propertyPath: minDistance
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6185332152063747264, guid: 0999d9246b0db2c44a5495092265315e, type: 3}
       propertyPath: scrollSpeed
       value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 6185332152063747264, guid: 0999d9246b0db2c44a5495092265315e, type: 3}
-      propertyPath: sensitivity
-      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 6185332152063747264, guid: 0999d9246b0db2c44a5495092265315e, type: 3}
       propertyPath: vasePartEscapeSpeed
@@ -14065,10 +14015,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8502133192923339697, guid: 0999d9246b0db2c44a5495092265315e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 330585548}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0999d9246b0db2c44a5495092265315e, type: 3}
 --- !u!33 &7135098123627860226
 MeshFilter:
