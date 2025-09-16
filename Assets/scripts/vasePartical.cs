@@ -11,9 +11,9 @@ public class vasePartical : MonoBehaviour
     public List<GameObject> vasePartNeighborsRequiredPosition = new List<GameObject>();
     public Transform vaseParticalPoint;
     public List<GameObject> vaseEdgePoints = new List<GameObject>();
-    //public Dictionary<Transform, Transform> vaseEdgeToNeighborPart = new Dictionary<Transform, Transform>();
-    //public Dictionary<Transform, Transform> edgeToEdge = new Dictionary<Transform, Transform>();
-  
+    public Dictionary<Transform, Transform> vaseEdgeToNeighborPart = new Dictionary<Transform, Transform>();
+    public Dictionary<Transform, Transform> edgeToEdge = new Dictionary<Transform, Transform>();
+
     [Header("overLapSphere settings")]
     public float overLapSphereRadius = 0.1f;
     public float detectionRadius = 0.1f;
@@ -70,31 +70,31 @@ public class vasePartical : MonoBehaviour
             }
         }
 
-        //if (vaseEdgeToNeighborPart.Count > 0)
-        //{
-        //    Gizmos.color = Color.black;
-        //    foreach (var kvp in vaseEdgeToNeighborPart)
-        //    {
-        //        if (kvp.Key != null && kvp.Value != null)
-        //        {
-        //            Gizmos.DrawLine(kvp.Key.position, kvp.Value.position);
-        //            Debug.Log("Distance from " + kvp.Key.name + " to " + kvp.Value.name + " : " + Vector3.Distance(kvp.Key.position, kvp.Value.position));
-        //        }
-        //    }
-        //}
+        if (vaseEdgeToNeighborPart.Count > 0)
+        {
+            Gizmos.color = Color.black;
+            foreach (var kvp in vaseEdgeToNeighborPart)
+            {
+                if (kvp.Key != null && kvp.Value != null)
+                {
+                    Gizmos.DrawLine(kvp.Key.position, kvp.Value.position);
+                    Debug.Log("Distance from " + kvp.Key.name + " to " + kvp.Value.name + " : " + Vector3.Distance(kvp.Key.position, kvp.Value.position));
+                }
+            }
+        }
 
-        //if (edgeToEdge.Count > 0)
-        //{
-        //    Gizmos.color = Color.white;
-        //    foreach (var kvp in edgeToEdge)
-        //    {
-        //        if (kvp.Key != null && kvp.Value != null)
-        //        {
-        //            Gizmos.DrawLine(kvp.Key.position, kvp.Value.position);
-        //            Debug.Log("Distance from " + kvp.Key.name + " to " + kvp.Value.name + " : " + Vector3.Distance(kvp.Key.position, kvp.Value.position));
-        //        }
-        //    }
-        //}
+        if (edgeToEdge.Count > 0)
+        {
+            Gizmos.color = Color.white;
+            foreach (var kvp in edgeToEdge)
+            {
+                if (kvp.Key != null && kvp.Value != null)
+                {
+                    Gizmos.DrawLine(kvp.Key.position, kvp.Value.position);
+                    Debug.Log("Distance from " + kvp.Key.name + " to " + kvp.Value.name + " : " + Vector3.Distance(kvp.Key.position, kvp.Value.position));
+                }
+            }
+        }
     }
 
     public void FindNeighbors(MeshFilter mf)
@@ -126,25 +126,25 @@ public class vasePartical : MonoBehaviour
                                 vasePartNeighbors.Add(neighbor);
                                 vasePartNeighborsRequiredPosition.Add(x);
                             }
-                            //if (!vaseEdgeToNeighborPart.ContainsKey(child))
-                            //{
-                            //    float min = float.MaxValue;
-                            //    Transform nearestPoint = null;
+                            if (!vaseEdgeToNeighborPart.ContainsKey(child.transform))
+                            {
+                                float min = float.MaxValue;
+                                Transform nearestPoint = null;
 
-                            //    foreach (Transform edgePoint in neighbor.vaseEdgePoints)
-                            //    {
-                            //        float distance = Vector3.Distance(child.transform.position, edgePoint.transform.position);
+                                foreach (GameObject edgePoint in neighbor.vaseEdgePoints)
+                                {
+                                    float distance = Vector3.Distance(child.transform.position, edgePoint.transform.position);
 
-                            //        if (min > distance)
-                            //        {
-                            //            min = distance;
-                            //            nearestPoint = edgePoint;
-                            //        }
-                            //    }
+                                    if (min > distance)
+                                    {
+                                        min = distance;
+                                        nearestPoint = edgePoint.transform;
+                                    }
+                                }
 
-                            //    edgeToEdge.Add(child, nearestPoint);
-                            //    vaseEdgeToNeighborPart.Add(child, neighbor.vaseParticalPoint);
-                            //}
+                                edgeToEdge.Add(child.transform, nearestPoint);
+                                vaseEdgeToNeighborPart.Add(child.transform, neighbor.vaseParticalPoint);
+                            }
                         }
                     }
                 }
@@ -316,9 +316,9 @@ public class BoundaryEdgeEditor : Editor
         vasePartical vp = mf.GetComponent<vasePartical>();
 
         vp.vasePartNeighbors.Clear();
-        //vp.vaseEdgeToNeighborPart.Clear();
+        vp.vaseEdgeToNeighborPart.Clear();
         vp.vaseEdgePoints.Clear();
-        //vp.edgeToEdge.Clear();
+        vp.edgeToEdge.Clear();
         vp.vasePartNeighborsRequiredPosition.Clear();
         vp.vaseParticalPoint = null;
 
